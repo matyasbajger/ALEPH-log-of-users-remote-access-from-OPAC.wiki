@@ -18,19 +18,19 @@ This is common text file that sould be later used for analyses according to libr
 `function open_window (loc)`
 add following lines to the beginning of the function:
 
-`<script language="Javascript">`
-`<!--`
-  `function open_window (loc)`
-  `{`
-    `//remote access logging`
-    `var path2log_remote_access_cgi='/cgi-bin/'`
-    `if ( loc.indexOf('service_type=MEDIA') > -1) {`
-       `var xhttpLoc = new XMLHttpRequest();`
-       `xhttpLoc.open('GET', path2log_remote_access_cgi+'log_remote_access.cgi?loc='+encodeURIComponent(loc), true);`
-       `xhttpLoc.send();`
-       `}`
-    `//remote access logging END`
-`… … …`
+    <script language="Javascript">
+    <!--
+    function open_window (loc)
+    {
+       //remote access logging
+       var path2log_remote_access_cgi='/cgi-bin/'
+       if ( loc.indexOf('service_type=MEDIA') > -1) {
+          var xhttpLoc = new XMLHttpRequest();
+          xhttpLoc.open('GET', path2log_remote_access_cgi+'log_remote_access.cgi?loc='+encodeURIComponent(loc), true);
+          xhttpLoc.send();
+          }
+       //remote access logging END
+    … … …
 
 Replace value in the variable `path2log_remote_access_cgi` to real location of CGI scripts according to your Apache configuration.
 
