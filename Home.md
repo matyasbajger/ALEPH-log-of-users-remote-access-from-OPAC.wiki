@@ -17,7 +17,7 @@ This is common text file that sould be later used for analyses according to libr
 1.  Modify www template file include-window. In this file, in Javascript function 
 `function open_window (loc)`
 add following lines to the beginning of the function:
-
+```
     <script language="Javascript">
     <!--
     function open_window (loc)
@@ -31,7 +31,7 @@ add following lines to the beginning of the function:
           }
        //remote access logging END
     … … …
-
+```
 Replace value in the variable `path2log_remote_access_cgi` to real location of CGI scripts according to your Apache configuration.
 
 
